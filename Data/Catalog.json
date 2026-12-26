@@ -1,1 +1,1 @@
-{"FormatVersion":"2","DefaultDomain":null,"Domains":[]}
+{"FormatVersion":"2","DefaultDomain":"HandPoseEstimation","Domains":[{"Id":"HandPoseEstimation","Name":"手部姿态估计","PaperCount":14,"Data":"Domains/HandPoseEstimation.c84866ef29c4b8a71d7527bb7ed16d95350ec6e03cbc6fff035e437d0ee0d7f2.json"}]}
