@@ -5,10 +5,24 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="robots" content="noindex,nofollow">
     <link rel="icon" href="./Icon.svg"><title>OriginLab Atlas · 研究地图</title>
-    <script type="module" crossorigin src="./assets/index-BHSFZzdj.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCOH5CAR.css">
+    <script type="module" crossorigin src="./assets/index-BB6X1Qa8.js"></script>
   </head>
-  <body>
+  <body hidden>
+<canvas id="ridge" aria-hidden="true"></canvas>
+<header><svg aria-hidden="true" width="27" height="28" viewBox="0 0 28 28" fill="none" stroke="#f6d47c" stroke-width="2.5"><path d="M2 8L14 2L26 8L14 14Z M2 14L14 20L26 14M2 20L14 26L26 20"/></svg><b>OriginLab <em>Atlas</em></b><button id="return">← Domain Map</button></header>
+<div id="galaxy">
+<canvas id="dust" aria-hidden="true"></canvas>
+<h1>Domain Map</h1>
+<div id="sky">
+<svg id="rings" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="shine"><stop stop-color="#aecefb" stop-opacity=".22"/><stop offset=".45" stop-color="#ffc562" stop-opacity=".42"/><stop offset="1" stop-color="#97f1ee" stop-opacity=".24"/></linearGradient></defs>
+<g fill="none" stroke="url(#shine)" stroke-width=".85"><ellipse cx="600" cy="297" rx="539" ry="165" transform="rotate(-12 600 297)"/><ellipse cx="600" cy="293" rx="495" ry="196" transform="rotate(14 600 293)"/><ellipse cx="600" cy="288" rx="391" ry="192" stroke-dasharray="2 8"/></g>
+</svg>
+</div></div>
+<section><h1></h1><nav aria-label="研究视角"></nav></section>
+<main aria-label="研究脉络图"></main>
+<dialog aria-labelledby="title"><div class="top"><b></b><button aria-label="关闭">×</button></div><article><h2 id="title"></h2><div class="org"></div><h3>摘要中译</h3><div id="abstract"></div></article><div class="actions"></div></dialog>
+<template id="classic">
     <header>
       <div class="wrap">
         <svg width="32" height="34" viewBox="0 0 36 36" aria-hidden="true">
@@ -21,5 +35,6 @@
       </div>
     </header>
     <main id="app" class="wrap" aria-live="polite">正在读取研究地图…</main>
+</template>
   </body>
 </html>
